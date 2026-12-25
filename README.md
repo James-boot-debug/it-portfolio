@@ -34,23 +34,4 @@ A responsive, static personal portfolio built with HTML, CSS and vanilla JavaScr
 4. Use the **Other** framework preset. Keep the root directory at the repository root and enable the Build Command override and leave its value empty. Leave the install command and output directory at their defaults (Vercel serves the project root when no public folder exists).
 5. Deploy, then open the generated URL. Additional Git pushes deploy updates automatically if the Git integration is configured.
 
-## Before publishing
 
-- Confirm your LinkedIn and GitHub links. These are taken from the resume PDF supplied with the conversation; the resume content itself uses the newer user revisions.
-- Confirm the occasional volunteer start date (August 2022 in the latest revision, versus August 2020 in the older PDF).
-- Confirm the February 2028 expected graduation date and January 2027 internship availability.
-- The public site and printable online resume omit the phone number intentionally. Add it only if you are comfortable with it being publicly visible.
-- Project illustrations are conceptual graphics, not actual screenshots. Replace them with your own screenshots if you want to demonstrate actual implementation.
-- The helpdesk project explicitly describes the use of AI assistance. No unverified project repository links are included.
-- The reservation project is described as one module of the existing university library website.
-- Add your final PDF resume later if desired; the included resume.html has a Print / Save PDF button and print styling.
-
-## Customize
-
-- index.html: all main portfolio text, sections, and contact links.
-- resume.html: printable resume, synchronized to the latest content in the conversation.
-- assets/styles.css: colors, typography, responsiveness and component styles.
-- assets/resume.css: printable resume layout.
-- assets/site.js: mobile menu, active navigation, copy-email action and print button.
-- assets/favicon.svg: monogram.
-- vercel.json: clean URLs for static deployment.
